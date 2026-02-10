@@ -8,6 +8,7 @@ info.txt
 /plugins
 /www
 /third_party/Potatso/Pods
+/third_party/CocoaLumberjack
 /Carthage
 xcuserdata/
 .vs/
